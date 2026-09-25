@@ -4,7 +4,7 @@ Welcome! This repository holds the **starter code** for the hands-on assignments
 **Backend Web Development** course. It is shared with **both students and mentors**.
 
 You will build real backend skills the way working engineers do: by writing code,
-pushing it to a branch, and opening a **Pull Request (PR)** for review.
+pushing it to a branch, and opening a **Pull nmRequest (PR)** for review.
 
 ---
 
